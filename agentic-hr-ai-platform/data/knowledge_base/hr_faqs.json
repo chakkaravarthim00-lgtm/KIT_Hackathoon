@@ -1,0 +1,66 @@
+{
+  "version": "1.0",
+  "last_updated": "2025-01-01",
+  "faqs": [
+    {
+      "id": 1,
+      "question": "How many leave days do I have?",
+      "keywords": ["leave balance", "how many days", "leave days", "annual leave left"],
+      "answer": "Full-time employees receive 21 working days of annual leave and 10 days of sick leave per year. You can check your current balance in the HR Portal or ask the chatbot 'What is my leave balance?'"
+    },
+    {
+      "id": 2,
+      "question": "How do I apply for leave?",
+      "keywords": ["apply leave", "request leave", "book leave", "take leave"],
+      "answer": "You can apply for leave through the HR Portal under 'Leave Requests', or simply tell the HR chatbot 'I want to apply for leave from [date] to [date]'. Annual leave requires 2 working days advance notice."
+    },
+    {
+      "id": 3,
+      "question": "What is the maternity leave policy?",
+      "keywords": ["maternity", "pregnancy", "baby", "maternal"],
+      "answer": "Female employees are entitled to 90 calendar days of paid maternity leave. It begins 4 weeks before the expected delivery date. Provide medical confirmation of pregnancy at least 8 weeks in advance."
+    },
+    {
+      "id": 4,
+      "question": "Can I carry over unused leave?",
+      "keywords": ["carry over", "unused leave", "rollover", "leftover leave"],
+      "answer": "You may carry over up to 5 days of unused annual leave to the following year. Any leave beyond 5 days will be forfeited at year-end. Sick leave cannot be carried over."
+    },
+    {
+      "id": 5,
+      "question": "What happens if I am sick?",
+      "keywords": ["sick", "ill", "unwell", "sick leave", "medical"],
+      "answer": "Notify your manager by 9:00 AM on the first day of illness. Use your sick leave balance (10 days/year). A medical certificate is required for absences exceeding 3 consecutive days."
+    },
+    {
+      "id": 6,
+      "question": "What is the remote work policy?",
+      "keywords": ["remote", "work from home", "wfh", "hybrid", "telecommute"],
+      "answer": "Employees may work remotely up to 2 days per week after completing 3 months of employment, subject to manager approval. Full remote arrangements require HR Director and Department Head sign-off."
+    },
+    {
+      "id": 7,
+      "question": "How do I reset my password?",
+      "keywords": ["password", "reset password", "forgot password", "login"],
+      "answer": "Visit the IT Portal at it.company.com/reset or contact the IT helpdesk at it@company.com. For the HR Portal specifically, click 'Forgot Password' on the login screen."
+    },
+    {
+      "id": 8,
+      "question": "What benefits am I entitled to?",
+      "keywords": ["benefits", "health insurance", "medical aid", "pension", "retirement"],
+      "answer": "Benefits include: medical aid (employee + family), group life insurance (3x annual salary), pension fund contribution (5% employer match), and an annual performance bonus. Enrol within 30 days of joining."
+    },
+    {
+      "id": 9,
+      "question": "How do I update my personal information?",
+      "keywords": ["update details", "change address", "update phone", "personal info"],
+      "answer": "Log in to the HR Portal and navigate to 'My Profile' to update personal details. For bank account changes (payroll), email payroll@company.com with supporting documentation."
+    },
+    {
+      "id": 10,
+      "question": "What is the performance review process?",
+      "keywords": ["performance review", "appraisal", "evaluation", "KPI"],
+      "answer": "Performance reviews occur bi-annually (June and December). You will receive a self-assessment form 2 weeks before your review meeting. Ratings are on a 1-5 scale, tied to your annual bonus."
+    }
+  ]
+}

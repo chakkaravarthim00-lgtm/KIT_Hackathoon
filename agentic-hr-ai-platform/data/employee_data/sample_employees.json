@@ -1,0 +1,58 @@
+[
+  {
+    "employee_id": "EMP-001001",
+    "first_name": "Priya",
+    "last_name": "Sharma",
+    "email": "priya.sharma@company.com",
+    "phone": "+91-9876543210",
+    "department": "Engineering",
+    "job_title": "Senior Software Engineer",
+    "manager_id": null,
+    "hire_date": "2022-03-15",
+    "status": "active",
+    "annual_leave_balance": 14.0,
+    "sick_leave_balance": 10.0
+  },
+  {
+    "employee_id": "EMP-001002",
+    "first_name": "Rahul",
+    "last_name": "Mehta",
+    "email": "rahul.mehta@company.com",
+    "phone": "+91-9876543211",
+    "department": "Human Resources",
+    "job_title": "HR Manager",
+    "manager_id": null,
+    "hire_date": "2020-07-01",
+    "status": "active",
+    "annual_leave_balance": 21.0,
+    "sick_leave_balance": 8.0
+  },
+  {
+    "employee_id": "EMP-001003",
+    "first_name": "Ananya",
+    "last_name": "Nair",
+    "email": "ananya.nair@company.com",
+    "phone": "+91-9876543212",
+    "department": "Marketing",
+    "job_title": "Marketing Executive",
+    "manager_id": null,
+    "hire_date": "2025-01-10",
+    "status": "onboarding",
+    "annual_leave_balance": 21.0,
+    "sick_leave_balance": 10.0
+  },
+  {
+    "employee_id": "EMP-001004",
+    "first_name": "Karthik",
+    "last_name": "Iyer",
+    "email": "karthik.iyer@company.com",
+    "phone": "+91-9876543213",
+    "department": "Finance",
+    "job_title": "Financial Analyst",
+    "manager_id": null,
+    "hire_date": "2021-11-22",
+    "status": "active",
+    "annual_leave_balance": 7.5,
+    "sick_leave_balance": 5.0
+  }
+]

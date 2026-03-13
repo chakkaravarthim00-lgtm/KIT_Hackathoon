@@ -1,0 +1,74 @@
+===========================================================
+COMPANY HR LEAVE POLICY
+Version: 2025.1 | Effective Date: January 1, 2025
+===========================================================
+
+1. ANNUAL LEAVE
+---------------
+- All full-time employees are entitled to 21 working days of annual leave per year.
+- Leave accrues monthly (1.75 days/month).
+- Employees must give at least 2 working days' advance notice for annual leave.
+- Up to 5 days of unused leave may be carried over to the following year.
+- Leave must be approved by the direct line manager.
+- Leave during probation period (first 3 months) requires HR director approval.
+
+2. SICK LEAVE
+-------------
+- Employees are entitled to 10 days of paid sick leave per year.
+- Medical certificate required for absences exceeding 3 consecutive days.
+- Sick leave cannot be carried over to the next calendar year.
+- Employees must notify their manager by 9:00 AM on the first day of illness.
+- Chronic illness situations should be discussed privately with HR.
+
+3. MATERNITY LEAVE
+------------------
+- Female employees are entitled to 90 calendar days of paid maternity leave.
+- Maternity leave begins 4 weeks before the expected delivery date.
+- Employees must provide medical confirmation of pregnancy at least 8 weeks in advance.
+- After the mandatory period, additional unpaid leave of up to 30 days may be granted.
+
+4. PATERNITY LEAVE
+------------------
+- Male employees are entitled to 10 working days of paid paternity leave.
+- Must be taken within 30 days of the child's birth.
+- Adoption leave follows the same rules as paternity leave.
+
+5. EMERGENCY / COMPASSIONATE LEAVE
+------------------------------------
+- Up to 3 working days for bereavement of an immediate family member.
+- Up to 1 day for emergency situations (house emergency, urgent family matter).
+- Documentation may be required at HR's discretion.
+- Manager approval required.
+
+6. UNPAID LEAVE
+---------------
+- Available after exhaustion of paid leave balances.
+- Maximum 30 consecutive days of unpaid leave.
+- Requires HR Director and Department Head approval.
+- Employee benefits continue during unpaid leave (employee pays contribution).
+
+7. PUBLIC HOLIDAYS
+------------------
+- Employees are entitled to all official public holidays as declared by the government.
+- Work on public holidays is compensated at 1.5x the standard daily rate.
+
+8. LEAVE APPLICATION PROCESS
+------------------------------
+1. Employee submits leave request via the HR Portal or HR AI Chatbot.
+2. System automatically checks leave balance and policy compliance.
+3. Request is forwarded to the line manager for approval.
+4. Manager approves or rejects within 2 working days.
+5. Employee receives email notification of the decision.
+6. Leave records are automatically updated upon approval.
+
+9. LEAVE ABUSE POLICY
+-----------------------
+- Repeated pattern of Monday/Friday absences will be investigated.
+- False medical certificates are grounds for disciplinary action.
+- Excessive sick leave may result in a medical fitness-for-work assessment.
+
+10. CONTACT
+-----------
+For leave-related queries: hr@company.com | Extension: 100
+HR Portal: http://localhost:3000
+===========================================================
